@@ -14,6 +14,8 @@
 ## Практические задания
 
 - [Практика №3. Структуры данных (PDF)](practice/practice-03-data-structures.pdf)
+- [Практика №4. STL, регулярные выражения и файлы (PDF)](practice/practice-04-stl.pdf)
+- [Практика №5. Индивидуальные задания по классам (PDF)](practice/practice-05-individual-classes.pdf)
 
 ## Git и командная тренировка
 
